@@ -1,0 +1,530 @@
+{
+ "title": "Aqentris project page",
+ "type": "page",
+ "version": "0.4",
+ "page_settings": {
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "0bc3947",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "16",
+     "row": "16",
+     "isLinked": true,
+     "unit": "px",
+     "size": 16
+    },
+    "padding": {
+     "unit": "px",
+     "top": "72",
+     "right": "24",
+     "bottom": "72",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "72",
+     "right": "24",
+     "bottom": "72",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "56",
+     "right": "20",
+     "bottom": "56",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#0b1f26"
+   },
+   "elements": [
+    {
+     "id": "280907a",
+     "elType": "widget",
+     "settings": {
+      "editor": "<p><a href=\"#sg-portfolio\" style=\"color:#2fb5a0\">&larr; All projects</a></p>",
+      "text_color": "#d6e0e4",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "widgetType": "text-editor"
+    },
+    {
+     "id": "61ecb1d",
+     "elType": "widget",
+     "settings": {
+      "source": "current",
+      "show_header": "yes",
+      "show_video": "",
+      "show_overview": "",
+      "show_features": "",
+      "show_case": "",
+      "show_gallery": "",
+      "show_testimonial": "",
+      "show_facts": "",
+      "show_back": "",
+      "show_related": "",
+      "heading_color": "#ffffff",
+      "text_color": "#d6e0e4",
+      "muted_color": "#2fb5a0"
+     },
+     "elements": [],
+     "widgetType": "cew-portfolio-project"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "c45b584",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "16",
+     "row": "16",
+     "isLinked": true,
+     "unit": "px",
+     "size": 16
+    },
+    "padding": {
+     "unit": "px",
+     "top": "72",
+     "right": "24",
+     "bottom": "72",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "72",
+     "right": "24",
+     "bottom": "72",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "56",
+     "right": "20",
+     "bottom": "56",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#ffffff"
+   },
+   "elements": [
+    {
+     "id": "5546aae",
+     "elType": "widget",
+     "settings": {
+      "source": "current",
+      "show_header": "",
+      "show_video": "yes",
+      "show_overview": "yes",
+      "show_features": "yes",
+      "show_case": "yes",
+      "show_gallery": "yes",
+      "show_testimonial": "yes",
+      "show_facts": "yes",
+      "show_back": "yes",
+      "show_related": ""
+     },
+     "elements": [],
+     "widgetType": "cew-portfolio-project"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "3972287",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "16",
+     "row": "16",
+     "isLinked": true,
+     "unit": "px",
+     "size": 16
+    },
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "24",
+     "bottom": "64",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "72",
+     "right": "24",
+     "bottom": "72",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "56",
+     "right": "20",
+     "bottom": "56",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#f2f5f6"
+   },
+   "elements": [
+    {
+     "id": "39dd4e6",
+     "elType": "widget",
+     "settings": {
+      "source": "current",
+      "show_header": "",
+      "show_video": "",
+      "show_overview": "",
+      "show_features": "",
+      "show_case": "",
+      "show_gallery": "",
+      "show_testimonial": "",
+      "show_facts": "",
+      "show_back": "",
+      "show_related": "yes"
+     },
+     "elements": [],
+     "widgetType": "cew-portfolio-project"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "22823d9",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "16",
+     "row": "16",
+     "isLinked": true,
+     "unit": "px",
+     "size": 16
+    },
+    "padding": {
+     "unit": "px",
+     "top": "88",
+     "right": "24",
+     "bottom": "88",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "72",
+     "right": "24",
+     "bottom": "72",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "56",
+     "right": "20",
+     "bottom": "56",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#0b5563"
+   },
+   "elements": [
+    {
+     "id": "16d2a8a",
+     "elType": "widget",
+     "settings": {
+      "title": "Let's work together",
+      "header_size": "div",
+      "title_color": "#2fb5a0",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 13,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 1.6,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase"
+     },
+     "elements": [],
+     "widgetType": "heading"
+    },
+    {
+     "id": "3248290",
+     "elType": "widget",
+     "settings": {
+      "title": "Have a project in mind?",
+      "header_size": "h2",
+      "title_color": "#ffffff",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 48,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 40,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 30,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.1,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": -1.2,
+       "sizes": []
+      },
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 60,
+       "sizes": []
+      },
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "widgetType": "heading"
+    },
+    {
+     "id": "530975d",
+     "elType": "widget",
+     "settings": {
+      "editor": "<p>Tell us what you are building and we will help you define a practical way forward.</p>",
+      "text_color": "#d6e0e4",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.7,
+       "sizes": []
+      },
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 55,
+       "sizes": []
+      },
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "widgetType": "text-editor"
+    },
+    {
+     "id": "0a81d6e",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_gap": {
+       "column": "12",
+       "row": "12",
+       "isLinked": true,
+       "unit": "px",
+       "size": 12
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "7c9637b",
+       "elType": "widget",
+       "settings": {
+        "text": "Start a Project",
+        "link": {
+         "url": "#sg-contact",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "align": "left",
+        "selected_icon": {
+         "value": "fas fa-arrow-right",
+         "library": "fa-solid"
+        },
+        "icon_align": "row-reverse",
+        "icon_indent": {
+         "unit": "px",
+         "size": 8,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "button_text_color": "#ffffff",
+        "background_color": "#e11d48",
+        "hover_color": "#ffffff",
+        "button_background_hover_color": "#be123c",
+        "text_padding": {
+         "unit": "px",
+         "top": "15",
+         "right": "26",
+         "bottom": "15",
+         "left": "26",
+         "isLinked": false
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "8",
+         "right": "8",
+         "bottom": "8",
+         "left": "8",
+         "isLinked": true
+        }
+       },
+       "elements": [],
+       "widgetType": "button"
+      },
+      {
+       "id": "68912e0",
+       "elType": "widget",
+       "settings": {
+        "text": "View Packages",
+        "link": {
+         "url": "#sg-packages",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "align": "left",
+        "selected_icon": {
+         "value": "",
+         "library": ""
+        },
+        "icon_align": "row-reverse",
+        "icon_indent": {
+         "unit": "px",
+         "size": 8,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "button_text_color": "#ffffff",
+        "background_color": "#FFFFFF00",
+        "hover_color": "#ffffff",
+        "button_background_hover_color": "#FFFFFF1A",
+        "text_padding": {
+         "unit": "px",
+         "top": "15",
+         "right": "26",
+         "bottom": "15",
+         "left": "26",
+         "isLinked": false
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "8",
+         "right": "8",
+         "bottom": "8",
+         "left": "8",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#FFFFFF66"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ]
+}

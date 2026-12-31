@@ -1,0 +1,68 @@
+/* Sweetgrid Packages: admin screens */
+
+/* ---- Package editor ---------------------------------------------------- */
+.sgp .sgp-field { margin: 0 0 14px; }
+.sgp .sgp-field > label:first-child,
+.sgp .sgp-field > label.sgp-check { display: block; margin-bottom: 4px; font-weight: 600; }
+.sgp .sgp-field .description { display: block; margin-top: 4px; }
+.sgp .sgp-req { color: #d63638; }
+.sgp .sgp-check { display: flex !important; align-items: center; gap: 6px; }
+.sgp .sgp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; }
+.sgp .sgp-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sgp .sgp-billing-custom { margin-top: 6px; }
+.sgp .sgp-billing-custom[hidden] { display: none; }
+@media (max-width: 960px) { .sgp .sgp-grid, .sgp .sgp-grid--3 { grid-template-columns: minmax(0, 1fr); } }
+
+.sgp .sgp-hint { margin: 0 0 12px; padding: 10px 14px; background: #f0f6f7; border-left: 3px solid #0b5563; }
+
+.sgp-bulk { margin: 0 0 14px; padding: 10px 14px; border: 1px solid #dcdcde; border-radius: 4px; background: #fafafa; }
+.sgp-bulk summary { cursor: pointer; font-weight: 600; }
+.sgp-bulk textarea { margin: 10px 0 4px; font-family: Consolas, Monaco, monospace; font-size: 13px; }
+
+.sgp-table { border-collapse: collapse; }
+.sgp-table th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.sgp-table td, .sgp-table th { padding: 6px 8px; vertical-align: middle; }
+.sgp-row input[type="text"], .sgp-row select { width: 100%; }
+.sgp-row .sgp-section { min-width: 110px; }
+.sgp-row .sgp-name { min-width: 200px; }
+.sgp-row__value { min-width: 190px; }
+.sgp-row__value .sgp-text { margin-top: 4px; }
+.sgp-row__value .sgp-text[hidden] { display: none; }
+.sgp-row__handle { width: 28px; cursor: move; color: #8c8f94; }
+.sgp-row__card { width: 60px; text-align: center; }
+.sgp-row__del { width: 28px; text-align: center; }
+.sgp-del { font-size: 20px; line-height: 1; text-decoration: none; }
+.sgp-row.ui-sortable-helper { background: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.18); display: table; }
+.sgp-row-placeholder td { height: 44px; background: #f0f6f7; border: 2px dashed #8c8f94; }
+
+/* ---- Groups: shortcode boxes ------------------------------------------- */
+.sgp-codes { display: grid; gap: 8px; }
+.sgp-code { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.sgp-code__label { min-width: 210px; color: #50575e; }
+.sgp-code code { padding: 4px 8px; background: #f0f0f1; }
+
+/* ---- Settings ---------------------------------------------------------- */
+.sgp-settings .form-table th { width: 220px; }
+.sgp-logo-preview img { max-width: 220px; max-height: 80px; display: block; margin-bottom: 8px; border: 1px solid #dcdcde; padding: 6px; background: #fff; }
+.sgp-ok { color: #00a32a; font-weight: 700; }
+.sgp-bad { color: #d63638; font-weight: 700; }
+
+/* ---- Requests ---------------------------------------------------------- */
+.sgr-detail { width: 100%; border-collapse: collapse; }
+.sgr-detail th { width: 120px; padding: 8px 12px 8px 0; text-align: left; vertical-align: top; color: #50575e; font-weight: 600; }
+.sgr-detail td { padding: 8px 0; border-bottom: 1px solid #f0f0f1; }
+.sgr-actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+.sgr-pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #f0f0f1; color: #3c434a; }
+.sgr-pill--new { background: #fcf0f1; color: #b32d2e; }
+.sgr-pill--contacted { background: #fcf9e8; color: #8a6d00; }
+.sgr-pill--progress { background: #e5f5fa; color: #0a4b78; }
+.sgr-pill--won { background: #edfaef; color: #007017; }
+.sgr-pill--lost { background: #f0f0f1; color: #646970; }
+
+/* ---- Page setup ------------------------------------------------------- */
+.sgp-setup h2 { margin-top: 28px; }
+.sgp-card { max-width: 52rem; padding: 18px 22px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; }
+.sgp-card .sgp-card__title { display: flex; align-items: center; gap: 10px; margin: 0 0 4px; font-size: 15px; }
+.sgp-card .sgr-actions { align-items: center; }
+.sgp-card .sgr-actions form { margin: 0; }
+.sgp-card .form-table th { width: 220px; padding-left: 0; }
