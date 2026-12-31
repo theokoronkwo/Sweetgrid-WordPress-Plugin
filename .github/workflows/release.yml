@@ -17,6 +17,15 @@ jobs:
       - name: Check out the code
         uses: actions/checkout@v4
 
+      - name: Make sure the whole plugin is in the repository
+        run: |
+          for f in sweetgrid.php includes/class-plugin.php includes/class-updater.php lib/dompdf/autoload.inc.php lib/plugin-update-checker/plugin-update-checker.php assets/templates/project-page.json; do
+            if [ ! -f "$f" ]; then
+              echo "::error::$f is missing from the repository. Push the complete plugin folder (including lib/) before tagging a release."
+              exit 1
+            fi
+          done
+
       - name: The tag must match the plugin version
         run: |
           TAG="${GITHUB_REF_NAME#v}"

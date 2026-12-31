@@ -28,7 +28,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 final class Updater {
 
 	/** Where releases are published. Change it here, in wp-config.php, or with the filter. */
-	const DEFAULT_REPO = 'https://github.com/aqentristech/sweetgrid/';
+	const DEFAULT_REPO = 'https://github.com/Free-prince/Sweetgrid-WordPress-Plugin/';
 
 	/** @var object|null The update checker instance (kept so tests and other code can reach it). */
 	public static $checker = null;

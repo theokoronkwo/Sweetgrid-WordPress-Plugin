@@ -4,7 +4,7 @@ Tags: elementor, widgets, woocommerce, video playlist, comparison table
 Requires at least: 6.0
 Tested up to: 6.6
 Requires PHP: 7.4
-Stable tag: 3.8.0
+Stable tag: 3.8.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,9 @@ Only for the "Fetch Playlist / Channel" auto-fetch feature. Adding videos one at
 Not currently. Elementor's repeater control can't nest another repeater inside itself, so column value slots per row are capped at 6.
 
 == Changelog ==
+
+= 3.8.1 =
+* Changed: updates now come from the GitHub repository Free-prince/Sweetgrid-WordPress-Plugin.
 
 = 3.8.0 =
 * Fixed: project pages now open under your Portfolio page (for example yoursite.com/portfolio/my-project/) instead of a "/project/" address that is not a real page. Old /project/... links redirect automatically. Links are rebuilt automatically, and Portfolio > Page setup has a "Refresh links" button.

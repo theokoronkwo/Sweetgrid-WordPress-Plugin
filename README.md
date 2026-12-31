@@ -1,4 +1,4 @@
-# Sweetgrid Elementor Widgets (v3.8.0)
+# Sweetgrid Elementor Widgets (v3.8.1)
 
 16 widgets: Packages, Portfolio Grid, Project Details, Team Organogram, Dual Button,
 Vertical Timeline, Comparison Table, Video Playlist, Woo Mini Cart,
@@ -181,8 +181,8 @@ stored in the database and are never touched.
 2. Commit and push to `main`.
 3. Tag and push the tag (the tag must be `v` plus the same version):
    ```
-   git tag v3.7.1
-   git push origin v3.7.1
+   git tag v3.8.2
+   git push origin v3.8.2
    ```
 4. GitHub Actions builds `sweetgrid-3.7.1.zip` and publishes a Release. Within about 12 hours (or immediately
    after clicking "Check for updates" under the plugin on the Plugins screen) your sites show the update.
